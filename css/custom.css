@@ -1,0 +1,26 @@
+.services-spad {
+    display: flex;
+    justify-content: center; /* Căn giữa theo chiều ngang */
+    align-items: center;      /* Căn giữa theo chiều dọc (nếu có chiều cao) */
+    margin: 20px auto;        /* Căn giữa khối .services-spad */
+    padding: 0;
+    gap: 100px;
+}
+
+.cau2 {
+    padding-right: 70px;
+    display: flex;
+    align-items: center; 
+    justify-content: center; 
+}
+
+button {
+    display: block;         
+    padding: 5px 15px;
+    margin: 20px auto;        
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
